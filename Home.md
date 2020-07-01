@@ -5,9 +5,9 @@ This modular library allows you to easily manage and plot data on any arduino di
 
 1. Download the library via Arduino IDE
 2. Open `simple plot` example
-3. Edit Adafruit_gfx library to match your hardware
-4. Compile and upload
-5. The Arduino's should display the following plot
+3. User the Adafruit library that is right for you. By default we `#include "Adafruit_ILI9341.h"` and instantiate an `Adafruit_ILI9341` object, as this is the most common configuration for Adafruit's TFT shields
+4. Compile and upload the code to your Arduino
+5. The Arduino's display should show the following
 ADD plot image 
 
 ## Simple plot
