@@ -3,7 +3,8 @@ This modular library allows you to easily manage and plot data on any arduino di
 
 ## Quickstart
 
-1. Download the library via Arduino IDE
+1. Download the Grafici library via Arduino IDE. This should download also the Adafruit_GFX library.
+> `Sketch > Include Library > Manage Libraries > Search for Grafici > Select and Install`
 2. Open `simple plot` example
 3. User the Adafruit library that is right for you. By default, in the Grafici examples we include the "Adafruit_ILI9341.h" library and instantiate an `Adafruit_ILI9341` object. This is becasue `ILI9341` is the most common display controller used in Adafruit's TFT shields
 4. Compile and upload the code to your Arduino
