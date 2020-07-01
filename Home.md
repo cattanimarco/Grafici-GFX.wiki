@@ -24,8 +24,4 @@ ADD plot image
 ## Contribute
 * The [dev doc](https://github.com/cattanimarco/Grafici-GFX/wiki/Dev-doc) is the right place to start!
 
-TODO Class diagram
-TODO Object oriented patterns and concepts
-TODO link to project to run library on computer
-
 
