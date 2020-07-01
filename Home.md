@@ -3,7 +3,12 @@ This modular library allows you to easily manage and plot data on any arduino di
 
 ## Quickstart
 
-download the library, edit adafruit, copile and go
+1. Download the library via Arduino IDE
+2. Open `simple plot` example
+3. Edit Adafruit_gfx library to match your hardware
+4. Compile and upload
+5. The Arduino's should display the following plot
+ADD plot image 
 
 ## Simple plot
 
