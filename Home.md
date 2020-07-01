@@ -18,11 +18,11 @@ This modular library allows you to easily manage and plot data on any arduino di
 ADD plot image 
 
 ## What is next?
-* Have a look at the examples provided with the library
+* Have a look at the [examples](https://github.com/cattanimarco/Grafici-GFX/wiki/Example) provided with the library
 
 
 ## Contribute
-* The dev doc is the right place to start!
+* The [dev doc](https://github.com/cattanimarco/Grafici-GFX/wiki/Dev-doc) is the right place to start!
 
 TODO Class diagram
 TODO Object oriented patterns and concepts
