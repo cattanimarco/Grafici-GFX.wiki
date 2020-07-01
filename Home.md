@@ -9,7 +9,7 @@ This modular library allows you to easily manage and plot data on any arduino di
     - Select `Grafici-GFX` and click `Install`
 2. Open the _simple plot_ example
     - `File > Examples > Grafici-GFX > simple-plot`
-3. If you are not using a standard Adafruit TFT shield, change the lines below to match you configuration
+3. If you are not using a standard Adafruit TFT shield, change the lines below to match your configuration
     - `#include Adafruit_ILI9341.h` 
     - `Adafruit_ILI9341 tft = Adafruit_ILI9341(10, 9);`
 4. Compile and upload the code to your Arduino
