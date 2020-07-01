@@ -2,6 +2,11 @@ Grafici GFX is a data plotting library for Adafruit GFX graphic libraries.
 This modular library allows you to easily manage and plot data on any arduino display/lcd supporting the Adafruit GFX library.
 
 ## Quickstart
+
+download the library, edit adafruit, copile and go
+
+## Simple plot
+
 Given an Adafruit_GFX object and an array of floats, creating a plot with the Grafici GFX library only takes two simple steps:
 
 1. Setup the library
