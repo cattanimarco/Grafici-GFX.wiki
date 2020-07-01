@@ -18,7 +18,7 @@ This modular library allows you to easily manage and plot data on any arduino di
 ADD plot image 
 
 ## What is next?
-* Have a look at the [examples](https://github.com/cattanimarco/Grafici-GFX/wiki/Example) provided with the library
+* Have a look at the [examples](https://github.com/cattanimarco/Grafici-GFX/wiki/Examples) provided with the library
 
 
 ## Contribute
