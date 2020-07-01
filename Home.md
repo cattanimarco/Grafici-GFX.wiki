@@ -15,7 +15,7 @@ This modular library allows you to easily manage and plot data on any arduino di
 4. Compile and upload the code to your Arduino
     - `Edit > Upload` or `CMD + U`
 5. The Arduino's display should show the following
-ADD plot image 
+![simple plot](https://github.com/cattanimarco/Grafici-Test/blob/master/imgs/simple_plot.bmp)
 
 ## What is next?
 * Have a look at the [examples](https://github.com/cattanimarco/Grafici-GFX/wiki/Examples) provided with the library
