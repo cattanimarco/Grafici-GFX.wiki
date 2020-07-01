@@ -4,10 +4,16 @@ This modular library allows you to easily manage and plot data on any arduino di
 ## Quickstart
 
 1. Download the Grafici library via Arduino IDE. This should download also the Adafruit_GFX library.
-   * `Sketch > Include Library > Manage Libraries > Search for Grafici > Select and Install`
+    - `Sketch > Include Library > Manage Libraries` or `SHIFT + CMD + I`
+    - Search for `Grafici`
+    - Select `Grafici-GFX` and click `Install`
 2. Open `simple plot` example
-3. User the Adafruit library that is right for you. By default, in the Grafici examples we include the "Adafruit_ILI9341.h" library and instantiate an `Adafruit_ILI9341` object. This is becasue `ILI9341` is the most common display controller used in Adafruit's TFT shields
+    - `File > Examples > Grafici-GFX > simple-plot`
+3. If you are not using a standard Adafruit TFT shield, change the lines below to match you configuration
+    - `#include Adafruit_ILI9341.h` 
+    - `Adafruit_ILI9341 tft = Adafruit_ILI9341(10, 9);`
 4. Compile and upload the code to your Arduino
+    - `Edit > Upload` or `CMD + U`
 5. The Arduino's display should show the following
 ADD plot image 
 
