@@ -1,6 +1,8 @@
 ## Class diagrams
 UML class diagrams divided by namespaces
 
+## Internal API
+
 ## Object oriented patterns and concepts
 
 ## Tools
