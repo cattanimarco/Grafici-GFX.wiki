@@ -17,9 +17,12 @@ This modular library allows you to easily manage and plot data on any arduino di
 5. The Arduino's display should show the following
 ADD plot image 
 
+## What is next?
+* Have a look at the examples provided with the library
 
 
 ## Contribute
+* The dev doc is the right place to start!
 
 TODO Class diagram
 TODO Object oriented patterns and concepts
