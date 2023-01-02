@@ -1,6 +1,8 @@
 # Grafici GFX
 Grafici GFX is a data plotting library for Adafruit GFX graphic libraries. 
 This modular library allows you to easily manage and plot data on any arduino display/lcd supporting the Adafruit GFX library.
+- A brief explanation of how Grafici works can be found in the [framework](Framework.md) section
+- More detailed information can be fount in the api documentation section
 
 ## Quickstart
 
@@ -24,6 +26,7 @@ The Arduino's display should show the following
 ![line_and_histogram image](https://raw.githubusercontent.com/cattanimarco/Grafici-Test/master/imgs/examples/line_and_histogram.bmp)
 
 ## Documentation
+- A brie
 * Have a look at the [user documentation](https://github.com/cattanimarco/Grafici-GFX/wiki/Api-Grafici) provided with the library
 
 
