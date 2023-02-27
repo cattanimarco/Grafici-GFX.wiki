@@ -26,6 +26,37 @@ The Arduino's display should show the following
 
 ![line_from_array image](https://raw.githubusercontent.com/cattanimarco/Grafici-Test/master/imgs/examples/line_from_array.bmp)
 
+# Examples
+
+## Plot the Gartner hype cycle
+There is no formula to use to plot the [Gartner hype cycle](https://en.wikipedia.org/wiki/Gartner_hype_cycle). This is because it is a graphical presentation for the maturity, adoption, and social application of specific technologies. 
+
+Let start with the initial hype for a technology ( hype = 0 ). After a `Technology Trigger` the hype reach its `Peak of Inflated Expectations` ( hype = 100 ). After, interest in the technology wanes as experiments and implementations fail to deliver. This is known as the `Trough of Disillusionment` ( hype = 20 ). After this pessimistic period, more instances of how the technology can benefit the enterprise start to crystallize and become more widely understood. This is called the `Slope of Enlightenment` ( hype = 50 ), a growth that only stabilize when mainstream adoption starts to take off. This final phase is called `Plateau of Productivity` ( hype = 60 ).
+
+To draw the Gartner hype cycle we will declare a representign the various phases of the cycle and then we will interpolate these data points.
+
+```cpp
+unsigned int hype_raw[] = {0, 100, 20, 50, 60, 60, 60};
+```
+
+We can now create the `hype` DataSource from the `hype_raw` c array (7 elements)
+```cpp
+DataArrayXY<int> hype{ hype_raw, 7 };
+```
+
+and the interpolated DataSource `interpolated_hype_cycle` (30 elements) from the DataSource `hype`.
+```cpp
+DataSpline<30> interpolated_hype_cycle{hype.x(),hype.y()};
+```
+
+Now we just need to plot `interpolated_hype_cycle`
+```cpp
+plot.line(interpolated_hype_cycle.x(), interpolated_hype_cycle.y(), interpolated_hype_cycle.y());
+```
+
+![gartner hype cycle plot](https://raw.githubusercontent.com/cattanimarco/Grafici-Test/master/imgs/wiki/gartner_hype_cycle.bmp)
+
+
 # Library Concepts
 The Grafici library work following few concepts. The easiest way to explain them is to start from the main drawing functions
 
@@ -94,7 +125,7 @@ declares a window occupying a quarter of the screen from `0.5 * width` to `1 * w
 
 Drawing a red rectangle from `0,0` (bottom left) to `1,1` (top right) will result in filling the whole region represented by `display_window`. This is because the coordinates are noormalized and relative to the parent `Window`.
 
-> **_NOTE:_**  to simplify things, the example skips the plotting layer and call directly the display driver
+> **_NOTE:_**  to simplify things, the example skips the plotting layer and call directly the display driver functions
 
 ```cpp
 display_driver.fill_rect({ 0, 0 }, { 1, 1 }, red, display_window);
